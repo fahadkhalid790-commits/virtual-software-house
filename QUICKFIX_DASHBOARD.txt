@@ -1,0 +1,11 @@
+// Quick Fix for Dashboard.js
+
+// 1. DELETE LINES 126-147 (the fetch chat messages block)
+// Find and delete from line 126 to 147 that starts with "// Fetch chat messages for this user"
+
+// 2. DELETE LINES 334-400 (the old chat UI section) 
+// Find and delete from line 334 (comment "Floating chat button + popup") to line 400 (the closing }))
+
+// 3. ADD THIS CODE at line 334 (where you deleted the old chat UI):
+        {/* WhatsApp-style Chat Component */}
+        <WhatsAppChat userEmail={userEmail} userRole={userRole} />
